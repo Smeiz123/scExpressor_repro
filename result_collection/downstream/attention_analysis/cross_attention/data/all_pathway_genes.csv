@@ -1,0 +1,361 @@
+Gene Name,Pathway
+PSMB2,CD3 path
+CCDC34,CD3 path
+RHOH,CD3 path
+IFIT1,CD3 path
+BLNK,CD3 path
+PAG1,CD3 path
+PRR5,CD3 path
+PTPN22,CD3 path
+IL27,CD3 path
+SH2D1A,CD3 path
+IL12RB2,CD3 path
+IL2RA,CD3 path
+PSMC3IP,CD3 path
+MYD88,CD3 path
+UBC,CD3 path
+MAP4K1,CD3 path
+GATA3,CD3 path
+CD4,CD3 path
+BCL2L1,CD3 path
+TBX21,CD3 path
+BTLA,CD3 path
+PROCA1,CD3 path
+CD200,CD3 path
+PDCD1,CD3 path
+HIF1A,CD3 path
+RAC1,CD3 path
+CATSPER1,CD3 path
+MX1,CD3 path
+RXRA,CD3 path
+CXCR3,CD3 path
+TAL1,CD3 path
+IL18R1,CD3 path
+NFKB2,CD3 path
+PSMD1,CD3 path
+SRC,CD3 path
+DLAT,CD3 path
+PTPN6,CD3 path
+NFATC2,CD3 path
+IRF5,CD3 path
+ICOS,CD3 path
+CALM2,CD3 path
+CHP1,CD3 path
+PIK3CD-AS2,CD3 path
+LCK,CD3 path
+PRF1,CD3 path
+NFIL3,CD3 path
+TRBC1,CD3 path
+SH2B3,CD3 path
+CD3E,CD3 path
+CD8B,CD3 path
+ZFP36L1,CD3 path
+CCR7,CD3 path
+CARD9,CD3 path
+CDK4,CD3 path
+NFKBIA,CD3 path
+YES1,CD3 path
+GRAP2,CD3 path
+SPN,CD3 path
+FOS,CD3 path
+PTPN7,CD3 path
+CD28,CD3 path
+IL18RAP,CD3 path
+RUNX1,CD3 path
+DCBLD1,CD3 path
+CD22,CD3 path
+PSMA2,CD3 path
+CXCR6,CD3 path
+IL6,CD3 path
+PCSK1N,CD3 path
+JUN,CD3 path
+LAT2,CD3 path
+TRAV8-4,CD3 path
+TNF,CD3 path
+MAP3K7CL,CD3 path
+PLEKHO2,CD3 path
+HLA-DQB1,CD3 path
+RARA,CD3 path
+CXCL16,CD3 path
+MAPK13,CD3 path
+PIK3R1,CD3 path
+CARD6,CD3 path
+PLCG2,CD3 path
+ITGA4,CD3 path
+PPP2R5C,CD3 path
+CCND1,CD3 path
+CCR1,CD3 path
+SAPCD2,CD3 path
+STAT4,CD3 path
+TNFAIP3,CD3 path
+AHR,CD3 path
+NFKB1,CD3 path
+FPR2,CD3 path
+CD40LG,CD3 path
+BCL3,CD3 path
+CD80,CD3 path
+PSME2,CD3 path
+ITK,CD3 path
+TP53I11,CD3 path
+WASF1,CD3 path
+IFITM2,CD3 path
+PYCARD,CD3 path
+TUBB6,CD3 path
+CHPF,CD3 path
+SKAP1,CD3 path
+SETBP1,CD3 path
+HLA-DQA1,CD3 path
+RIPK2,CD3 path
+CAMK4,CD3 path
+HLA-DRA,CD3 path
+NFATC1,CD3 path
+TIGIT,CD3 path
+IFNG,CD3 path
+TNFRSF1A,CD3 path
+PPFIBP1,CD3 path
+SOCS1,CD3 path
+HLA-DPB1,CD3 path
+CTLA4,CD3 path
+PRELID1,CD3 path
+MAP2K3,CD3 path
+CDKN2A,CD3 path
+FYN,CD3 path
+TRAC,CD3 path
+TYROBP,CD3 path
+MAPK8IP1,CD3 path
+IL23R,CD3 path
+ENG,CD3 path
+ELF4,CD3 path
+C3AR1,CD3 path
+PRKCQ,CD3 path
+NFAT5,CD3 path
+IFIT2,CD3 path
+RORC,CD3 path
+JAK2,CD3 path
+FOXO3,CD3 path
+IL6R,CD3 path
+HLA-DPA1,CD3 path
+ITGA6,CD3 path
+CDKN1A,CD3 path
+CD8A,CD3 path
+IL23A,CD3 path
+MAP3K8,CD3 path
+TRAT1,CD3 path
+CD2,CD3 path
+FOXP3,CD3 path
+LTA,CD3 path
+CUX1,CD3 path
+CD247,CD3 path
+CD3D,CD3 path
+MEGF9,CD3 path
+MAPKAPK2,CD3 path
+LGMN,CD3 path
+CD3G,CD3 path
+PTPRO,CD3 path
+FLT3LG,CD3 path
+THEM4,CD3 path
+ITGB7,CD3 path
+GAB2,CD3 path
+TRAF1,CD3 path
+BATF,CD3 path
+HSP90AA1,CD3 path
+RORA,CD3 path
+IL1B,CD3 path
+CSF2RB,CD3 path
+IRF4,CD3 path
+CXCL10,CD3 path
+PLCG1,CD3 path
+IL10RB,CD3 path
+PAK1,CD3 path
+GNA13,CD3 path
+PSMD14,CD3 path
+HLA-DMA,CD3 path
+CDC42EP4,CD3 path
+NCR3,CD3 path
+CCR5,CD3 path
+IFITM1,CD3 path
+LTB,CD3 path
+CD5,CD3 path
+LINC00866,CD3 path
+IL17RA,CD3 path
+PSMA5,CD3 path
+GRB2,B cell path
+BLK,B cell path
+PPP3CC,B cell path
+PTCRA,B cell path
+CBL,B cell path
+ITGB2,B cell path
+KDM2B,B cell path
+PTPRC,B cell path
+USP5,B cell path
+CRK,B cell path
+GSK3A,B cell path
+NCK1,B cell path
+PPP3CA,B cell path
+NFATC3,B cell path
+MAX,B cell path
+CALM1,B cell path
+SH3BP2,B cell path
+BRAF,B cell path
+STIM1,B cell path
+EZH2,B cell path
+ICOSLG,B cell path
+CALM3,B cell path
+ITGAX,B cell path
+RAF1,B cell path
+GPR183,B cell path
+IGHM,B cell path
+RPS6KA1,B cell path
+PDPK1,B cell path
+ORAI1,B cell path
+NEAT1,B cell path
+ZEB2,B cell path
+PIP5K1B,B cell path
+NDUFB2,B cell path
+SOS1,B cell path
+RAC2,B cell path
+MALT1,B cell path
+VAV1,B cell path
+ISG15,B cell path
+RAPGEF1,B cell path
+LILRA2,B cell path
+CD1D,B cell path
+CRKL,B cell path
+CREB1,B cell path
+PIP5K1C,B cell path
+PTPN11,B cell path
+CR2,B cell path
+SELL,B cell path
+ATF2,B cell path
+CDC42,B cell path
+EBI3,B cell path
+MFGE8,B cell path
+TEC,B cell path
+PTPN18,B cell path
+INPPL1,B cell path
+GSK3B,B cell path
+TMSB10,B cell path
+CARD11,B cell path
+INPP5D,B cell path
+CD79A,B cell path
+IGHD,B cell path
+ELK1,B cell path
+PCGF1,B cell path
+SUZ12,B cell path
+CR1,B cell path
+SHC1,B cell path
+BCR,B cell path
+HRAS,B cell path
+ORAI2,B cell path
+SLC4A3,B cell path
+IL21R,B cell path
+BCL10,B cell path
+CD81,B cell path
+HCLS1,B cell path
+FOXO1,B cell path
+VAV2,B cell path
+PRKCB,B cell path
+ITPR1,B cell path
+RNF2,B cell path
+BCOR,B cell path
+EED,B cell path
+ITPR3,B cell path
+PPP3CB,B cell path
+IFNG-AS1,B cell path
+ATRAID,B cell path
+GTF2I,B cell path
+SH3KBP1,B cell path
+PIP5K1A,B cell path
+FCRL5,B cell path
+ITPR2,B cell path
+STAT5A,B cell path
+PSME4,Macrophage cell path
+PSMA6,Macrophage cell path
+PSMB10,Macrophage cell path
+CSPP1,Macrophage cell path
+REL,Macrophage cell path
+HLA-B,Macrophage cell path
+TLR7,Macrophage cell path
+CCL3,Macrophage cell path
+MAPK3,Macrophage cell path
+PIK3CB,Macrophage cell path
+TRAF3,Macrophage cell path
+IRF3,Macrophage cell path
+HLA-F,Macrophage cell path
+IRAK4,Macrophage cell path
+NLRP1,Macrophage cell path
+TOLLIP,Macrophage cell path
+PSMC1,Macrophage cell path
+TAB1,Macrophage cell path
+MIPEPP3,Macrophage cell path
+PIK3CD,Macrophage cell path
+STX4,Macrophage cell path
+PIK3R3,Macrophage cell path
+TAB2,Macrophage cell path
+NFKBIB,Macrophage cell path
+PSMA1,Macrophage cell path
+HLA-C,Macrophage cell path
+PSMD13,Macrophage cell path
+PSME1,Macrophage cell path
+PSMB6,Macrophage cell path
+IL12A,Macrophage cell path
+PSMD6,Macrophage cell path
+PSMB8,Macrophage cell path
+SNAP23,Macrophage cell path
+BECN1,Macrophage cell path
+TRAF6,Macrophage cell path
+TAB3,Macrophage cell path
+PSMB9,Macrophage cell path
+HLA-H,Macrophage cell path
+MAPK8,Macrophage cell path
+PSMD11,Macrophage cell path
+TLR5,Macrophage cell path
+HLA-A,Macrophage cell path
+PSMD8,Macrophage cell path
+UBA52,Macrophage cell path
+ARFGAP2,Macrophage cell path
+TLR6,Macrophage cell path
+SEC61A1,Macrophage cell path
+MAP2K6,Macrophage cell path
+AKT1,Macrophage cell path
+PSMA4,Macrophage cell path
+B2M,Macrophage cell path
+PSMD10,Macrophage cell path
+MAP3K7,Macrophage cell path
+FADD,Macrophage cell path
+MAP2K7,Macrophage cell path
+TAP2,Macrophage cell path
+IKBKE,Macrophage cell path
+TGFB1,Macrophage cell path
+PSMD9,Macrophage cell path
+PSMD12,Macrophage cell path
+PSMD3,Macrophage cell path
+PSMD5,Macrophage cell path
+CCL4L2,Macrophage cell path
+IL1RAP,Macrophage cell path
+CCL5,Macrophage cell path
+MAPK1,Macrophage cell path
+AKT2,Macrophage cell path
+TLR3,Macrophage cell path
+RIPK1,Macrophage cell path
+TAPBP,Macrophage cell path
+S100A8,Macrophage cell path
+IKBKB,Macrophage cell path
+MAP1LC3A,Macrophage cell path
+CASP4,Macrophage cell path
+VAMP8,Macrophage cell path
+HSP90AB1,Macrophage cell path
+TIRAP,Macrophage cell path
+PSMB7,Macrophage cell path
+PSMC4,Macrophage cell path
+MAP2K2,Macrophage cell path
+HLA-E,Macrophage cell path
+IKBKG,Macrophage cell path
+PSMA7,Macrophage cell path
+PSMA3,Macrophage cell path
+SEC61B,Macrophage cell path
+PDIA3,Macrophage cell path
+PSMC2,Macrophage cell path
+MAP2K4,Macrophage cell path
+TGFBR1,Macrophage cell path
+MAPK9,Macrophage cell path

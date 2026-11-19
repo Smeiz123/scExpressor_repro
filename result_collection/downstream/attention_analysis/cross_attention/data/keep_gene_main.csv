@@ -1,0 +1,50 @@
+category,gene
+T-cell / TCR / activation,CD3E
+T-cell / TCR / activation,CD3G
+T-cell / TCR / activation,CD5
+T-cell / TCR / activation,CD6
+T-cell / TCR / activation,CD28
+T-cell / TCR / activation,CD40LG
+T-cell / TCR / activation,TRAT1
+T-cell / TCR / activation,SKAP1
+T-cell / TCR / activation,THEMIS
+T-cell / TCR / activation,BCL11B
+T-cell / TCR / activation,IL2
+T-cell / TCR / activation,IL2RA
+T-cell / TCR / activation,CTLA4
+T-cell / TCR / activation,TIGIT
+CD4 / naive-memory / lymphocyte state,IL7R
+CD4 / naive-memory / lymphocyte state,BACH2
+CD4 / naive-memory / lymphocyte state,RORA
+CD4 / naive-memory / lymphocyte state,LRRN3
+CD4 / naive-memory / lymphocyte state,HNRNPLL
+CD4 / naive-memory / lymphocyte state,CXCR5
+CD8 / cytotoxic / NK-like,CD8A
+CD8 / cytotoxic / NK-like,CD8B
+CD8 / cytotoxic / NK-like,NKG7
+CD8 / cytotoxic / NK-like,GNLY
+CD8 / cytotoxic / NK-like,GZMK
+CD8 / cytotoxic / NK-like,PRF1
+CD8 / cytotoxic / NK-like,CCL5
+CD8 / cytotoxic / NK-like,CXCR3
+CD8 / cytotoxic / NK-like,KLRG1
+CD8 / cytotoxic / NK-like,KLRB1
+NK receptor / CD56-related,KIR3DL1
+NK receptor / CD56-related,KLRC1
+NK receptor / CD56-related,KLRC3
+NK receptor / CD56-related,NCR1
+NK receptor / CD56-related,NCR3
+NK receptor / CD56-related,TYROBP
+NK receptor / CD56-related,NCAM1
+B-cell / BCR / naive B,CD19
+B-cell / BCR / naive B,MS4A1
+B-cell / BCR / naive B,CD79A
+B-cell / BCR / naive B,BLK
+B-cell / BCR / naive B,CD22
+B-cell / BCR / naive B,FCRL3
+B-cell / BCR / naive B,FCRL5
+B-cell / BCR / naive B,POU2AF1
+B-cell / BCR / naive B,PAX5
+B-cell / BCR / naive B,TCL1A
+B-cell / BCR / naive B,IGHM
+B-cell / BCR / naive B,IGHD
