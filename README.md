@@ -13,7 +13,11 @@ This repository contains the notebooks and supporting files for reproducing the 
 | `perturbation.zip`                | Perturb-CITE-seq protein prediction for [Figure 5](downstream/perturbation/Fig5.ipynb).                                                                                                                                                                             |
 | `scExpressor_spatial.zip`         | Spatial protein prediction for [Figure 3](scExpressor_spatial/Fig3.ipynb).                                                                                                                                                                                          |
 | `comprehensive_benchmark.zip`     | Bidirectional BMMC–PBMC (GSE139369) and CBMC–PBMC (GSE100866) transfer benchmarks, with aligned results, cell barcodes, and metric tables.                                                                                                                          |
-| `HIA_benchmark.zip`               | Per-method benchmark results for Human Cell Atlas blood, bone marrow, lung, and spleen datasets.                                                                                                                                                                    |
+| `HIA_benchmark_data.zip` | Human Cell Atlas data for the HIA benchmark. |
+| `HIA_benchmark_Blood.zip` | Per-method benchmark results for the Human Cell Atlas blood dataset. |
+| `HIA_benchmark_Bone_Marrow.zip` | Per-method benchmark results for the Human Cell Atlas bone marrow dataset. |
+| `HIA_benchmark_Lung.zip` | Per-method benchmark results for the Human Cell Atlas lung dataset. |
+| `HIA_benchmark_Spleen.zip` | Per-method benchmark results for the Human Cell Atlas spleen dataset. |                                                                                                                                                             |
 
 ## Benchmark workflows and prediction results
 
